@@ -1,2 +1,2 @@
-survey analysis sorry this is blank
-below you can see
+basic cleaning of survey analysis of 2022 data
+i doing this first time
